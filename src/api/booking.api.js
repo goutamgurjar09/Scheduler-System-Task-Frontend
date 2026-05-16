@@ -7,7 +7,7 @@ export const getPublicData =
     );
 
     return response.data;
-  };
+};
 
 export const getSlotsForDate =
   async (slug, date) => {
@@ -16,7 +16,7 @@ export const getSlotsForDate =
     );
 
     return response.data;
-  };
+};
 
 export const createBooking =
   async (slug, data) => {
@@ -26,4 +26,4 @@ export const createBooking =
     );
 
     return response.data;
-  };
+};

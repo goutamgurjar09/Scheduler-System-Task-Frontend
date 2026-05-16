@@ -1,12 +1,9 @@
 import { useForm } from "react-hook-form";
-
 import { Link } from "react-router-dom";
-
 import Input from "../../components/common/Input";
 import { loginSchema } from "../../validations/auth.validation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import Button from "../../components/common/Button";
-
 import { useLogin } from "../../hooks/useAuth";
 
 const Login = () => {
@@ -88,7 +85,6 @@ const Login = () => {
                 </div>
 
 
-                {/* Form */}
                 <form
                     onSubmit={handleSubmit(onSubmit)}
                     className="space-y-5"
@@ -113,7 +109,6 @@ const Login = () => {
                     />
 
 
-                    {/* Submit Button */}
                     <Button
                         type="submit"
                         disabled={isPending}
@@ -127,7 +122,6 @@ const Login = () => {
                 </form>
 
 
-                {/* Footer */}
                 <div
                     className="
             mt-6

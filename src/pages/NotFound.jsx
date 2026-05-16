@@ -26,7 +26,6 @@ const NotFound = () => {
         "
       >
 
-        {/* 404 */}
         <h1
           className="
             text-7xl
@@ -37,7 +36,6 @@ const NotFound = () => {
           404
         </h1>
 
-        {/* Title */}
         <h2
           className="
             text-2xl
@@ -48,7 +46,6 @@ const NotFound = () => {
           Page Not Found
         </h2>
 
-        {/* Description */}
         <p
           className="
             text-gray-500
@@ -61,7 +58,6 @@ const NotFound = () => {
           been moved.
         </p>
 
-        {/* Button */}
         <Link
           to="/"
           className="

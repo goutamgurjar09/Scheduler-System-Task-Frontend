@@ -8,7 +8,7 @@ export const createAvailability =
     );
 
     return response.data;
-  };
+};
 
 export const getMyAvailability =
   async () => {
@@ -17,7 +17,7 @@ export const getMyAvailability =
     );
 
     return response.data;
-  };
+};
 
 export const getBookingLink =
   async () => {
@@ -26,4 +26,4 @@ export const getBookingLink =
     );
 
     return response.data;
-  };
+};

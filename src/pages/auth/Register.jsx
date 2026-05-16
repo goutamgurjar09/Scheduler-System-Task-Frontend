@@ -1,15 +1,9 @@
 import { zodResolver } from "@hookform/resolvers/zod";
-
 import { useForm } from "react-hook-form";
-
 import { Link } from "react-router-dom";
-
 import Input from "../../components/common/Input";
-
 import Button from "../../components/common/Button";
-
 import { useRegister } from "../../hooks/useAuth";
-
 import {
   registerSchema,
 } from "../../validations/auth.validation";

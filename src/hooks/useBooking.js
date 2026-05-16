@@ -74,13 +74,11 @@ export const useCreateBooking =
 
     return useMutation({
       mutationFn: (data) =>  createBooking(slug, data),
-
       onSuccess: (data) => {
 
         showSuccess(
           data?.message || "Booking created successfully"
         );
-
         queryClient.invalidateQueries({
           queryKey: [
             "booking-slots",

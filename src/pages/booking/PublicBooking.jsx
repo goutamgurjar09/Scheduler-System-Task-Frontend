@@ -1,28 +1,20 @@
 import {
   useState,
 } from "react";
-
 import {
   useParams,
 } from "react-router-dom";
-
 import {
   useForm,
 } from "react-hook-form";
-
 import { zodResolver } from "@hookform/resolvers/zod";
-
 import {
   CalendarDays,
   Clock3,
 } from "lucide-react";
-
 import Container from "../../components/common/Container";
-
 import Button from "../../components/common/Button";
-
 import Loader from "../../components/common/Loader";
-
 import {
   usePublicData,
   useSlots,
@@ -32,7 +24,6 @@ import {
 import {
   bookingSchema,
 } from "../../validations/booking.validation";
-
 import {
   showError,
 } from "../../utils/toast";

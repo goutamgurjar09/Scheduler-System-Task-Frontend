@@ -49,9 +49,7 @@ export const useRegister = () => {
   const navigate = useNavigate();
 
   return useMutation({
-
     mutationFn: registerUser,
-
     onSuccess: (data) => {
       localStorage.setItem(
         "token",
@@ -81,7 +79,6 @@ export const useRegister = () => {
 
 
 export const useLogout = () => {
-
   const navigate = useNavigate();
   const logout = async () => {
 
